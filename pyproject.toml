@@ -1,0 +1,19 @@
+
+[project]
+name = "infinty-password-strength-analyzer"
+version = "0.1.0"
+description = "A Python-based password strength analysis tool."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
